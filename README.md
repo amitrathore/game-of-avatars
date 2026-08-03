@@ -2,6 +2,8 @@
 
 A self-contained static redesign of the Game of Avatars / Avatars International website, built for GitHub Pages.
 
+Production: [gameofavatars.com](https://gameofavatars.com)
+
 ## Run locally
 
 Open `index.html` directly, or serve the directory with any static web server:
