@@ -1,6 +1,6 @@
 # Game of Avatars
 
-A self-contained static redesign of the Game of Avatars / Avatars International website, built for GitHub Pages.
+A self-contained static redesign of the Game of Avatars website, built for GitHub Pages.
 
 Production: [gameofavatars.com](https://gameofavatars.com)
 
