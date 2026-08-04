@@ -3,7 +3,8 @@ const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matc
 document.getElementById("year").textContent = new Date().getFullYear();
 
 const revealTargets = document.querySelectorAll(
-  ".manifesto > *, .section-heading > *, .feature > *, .contact > *:not(.contact-orbit)"
+  ".manifesto > *, .section-heading > *, .feature > *, .entryways-intro > *, " +
+    ".entryway > *, .waitlist > *, .contact > *:not(.contact-orbit)"
 );
 
 if (reducedMotion || !("IntersectionObserver" in window)) {
